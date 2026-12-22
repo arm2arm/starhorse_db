@@ -7,12 +7,17 @@ The data location:
 *  https://data.aip.de/starhorse - FITS/HDF5/CSV
 
 
-## StarHorse 2026 (SH26) — branch `sh26`
+## StarHorse 2026 (SH26)
 
 New notebooks for the **SH26** public release (`sh26_public_v121126`) and its per-star posterior GMM companion (`sh26_gmm_v1`):
 
 * [sh26_data_access.ipynb](sh26_data_access.ipynb) — read the 46-column SH26 catalogue from `s3://sh26/sh26_public_v121126/` (anonymous read-only), apply the recommended `sh26_out_new == '0000'` selection, and plot a colour–magnitude diagram and parameter distributions.
 * [sh26pdf_gmm_plot.ipynb](sh26pdf_gmm_plot.ipynb) — read the `sh26pdf` bucket (`s3://sh26pdf/sh26_gmm_v1/`), reconstruct the 4-D Gaussian-mixture posterior for one star and plot its marginal PDFs against the published quantiles.
+* [sh26pdf_gmm_corner.ipynb](sh26pdf_gmm_corner.ipynb) — full 4-D corner plots for three example stars: mixture density credible regions (68/95/99.7 %), 1-sigma component ellipses, marginal PDFs and published 16/50/84 percentiles.
+
+Example corner plot (source_id `315284959550848`, tile `hp00000`):
+
+![SH26 GMM corner example](img/sh26_gmm_corner_example.png)
 
 S3 layout (public, anonymous read-only):
 
