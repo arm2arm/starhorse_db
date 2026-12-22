@@ -19,6 +19,10 @@ Example corner plot (source_id `315284959550848`, tile `hp00000`):
 
 ![SH26 GMM corner example](img/sh26_gmm_corner_example.png)
 
+Good vs bad GMM-fit examples (tile `hp00000`; left: GOOD 1–3, right: BAD 1–3; quality score = max |q_mix − q_pub| / (q84_pub − q16_pub) over q16/q50/q84 and the four parameters):
+
+![SH26 GMM good vs bad examples](img/sh26_gmm_examples_good_vs_bad.png)
+
 S3 layout (public, anonymous read-only):
 
 | bucket | prefix | contents |
