@@ -7,6 +7,24 @@ The data location:
 *  https://data.aip.de/starhorse - FITS/HDF5/CSV
 
 
+## StarHorse 2026 (SH26) — branch `sh26`
+
+New notebooks for the **SH26** public release (`sh26_public_v121126`) and its per-star posterior GMM companion (`sh26_gmm_v1`):
+
+* [sh26_data_access.ipynb](sh26_data_access.ipynb) — read the 46-column SH26 catalogue from `s3://sh26/sh26_public_v121126/` (anonymous read-only), apply the recommended `sh26_out_new == '0000'` selection, and plot a colour–magnitude diagram and parameter distributions.
+* [sh26pdf_gmm_plot.ipynb](sh26pdf_gmm_plot.ipynb) — read the `sh26pdf` bucket (`s3://sh26pdf/sh26_gmm_v1/`), reconstruct the 4-D Gaussian-mixture posterior for one star and plot its marginal PDFs against the published quantiles.
+
+S3 layout (public, anonymous read-only):
+
+| bucket | prefix | contents |
+|---|---|---|
+| `sh26` | `sh26_public_v121126/` | 12,288 HEALPix level-5 tiles, 375,328,032 rows, 46 columns |
+| `sh26` | `sh26_public_v121126_hpix/` | adaptive hierarchical HEALPix layout, 1,689 regions |
+| `sh26pdf` | `sh26_gmm_v1/` | per-star 4-D posterior GMM, 12,288 tiles, 68 columns |
+
+Endpoint: `https://s3.data.aip.de:9000` (region `de-ost-aip`).
+
+
 # Dataset version
 * 10.07.2019: **v0.5**
 
