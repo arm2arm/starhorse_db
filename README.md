@@ -1,5 +1,5 @@
 # StarHorse
-Example notebooks for accessing the StarHorse datasets: https://arxiv.org/abs/1904.11302
+Example notebooks for accessing the StarHorse datasets: https://arxiv.org/abs/1904.11302 (earlier StarHorse release).
 
 The data location:
 
@@ -8,6 +8,16 @@ The data location:
 
 
 ## StarHorse 2026 (SH26)
+
+**Paper:** A. Khalatyan, F. Anders, C. Chiappini, A. B. A. Queiroz, S. Nepal & G. Limberg (2026),
+*Updated StarHorse results for Gaia DR3 stars: Sharper maps of the inner Milky Way and beyond*,
+in *Highlights on Spanish Astrophysics XIII, Proceedings of the XVII Scientific Meeting of the Spanish Astronomical Society* (Tarragona, Spain); [arXiv:XXXXX](https://arxiv.org/abs/XXXXX) (placeholder).
+
+**Data release:** [doi:10.17876/data/2026_1](https://doi.org/10.17876/data/2026_1).
+
+The catalogue contains **375,328,032 converged stars** (93.3 % of the 402,121,784 Gaia DR3 sources with G < 18.5 mag):
+**204,239,475** with `SHBOOST = True` and **171,088,557** with `SHBOOST = False`; the recommended clean selection
+(`sh26_out_new == '0000'`) contains **336,482,914** stars (90 % of the converged catalogue).
 
 New notebooks for the **SH26** public release (`sh26_public_v121126`) and its per-star posterior GMM companion (`sh26_gmm_v1`):
 
