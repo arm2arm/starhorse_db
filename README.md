@@ -13,7 +13,7 @@ The data location:
 *Updated StarHorse results for Gaia DR3 stars: Sharper maps of the inner Milky Way and beyond*,
 in *Highlights of Spanish Astrophysics XIII, Proceedings of the XVII Scientific Meeting of the Spanish Astronomical Society* (Tarragona, Spain); [arXiv:2612.38859](https://arxiv.org/abs/2612.38859).
 
-**Data release:** [doi:10.17876/data/2026_1](https://doi.org/10.17876/data/2026_1).
+**Data release:** [doi:10.17876/data/2026_1](https://doi.org/10.17876/data/2026_1). Citation metadata: [CITATION.cff](CITATION.cff).
 
 The catalogue contains **375,328,032 converged stars** (93.3 % of the 402,121,784 Gaia DR3 sources with G < 18.5 mag):
 **204,239,475** with `SHBOOST = True` and **171,088,557** with `SHBOOST = False`; the recommended clean selection

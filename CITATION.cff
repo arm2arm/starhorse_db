@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use these notebooks or the StarHorse 2026 (SH26) catalogue, please cite the SH26 paper and the data release."
+type: software
+title: "starhorse_db: example notebooks for accessing the StarHorse catalogues"
+authors:
+  - family-names: Khalatyan
+    given-names: Arman
+    affiliation: "Leibniz-Institut für Astrophysik Potsdam (AIP)"
+license: MIT
+repository-code: "https://github.com/arm2arm/starhorse_db"
+url: "https://data.aip.de/projects/starhorse2026.html"
+identifiers:
+  - type: doi
+    value: 10.17876/data/2026_1
+    description: "StarHorse 2026 (SH26) data release"
+keywords:
+  - StarHorse
+  - Gaia DR3
+  - stellar parameters
+  - distances
+  - extinctions
+  - astronomy
+preferred-citation:
+  type: conference-paper
+  title: "Updated StarHorse results for Gaia DR3 stars: Sharper maps of the inner Milky Way and beyond"
+  authors:
+    - family-names: Khalatyan
+      given-names: Arman
+    - family-names: Anders
+      given-names: Friedrich
+    - family-names: Chiappini
+      given-names: Cristina
+    - family-names: Queiroz
+      given-names: Anna B. A.
+    - family-names: Nepal
+      given-names: Samir
+    - family-names: Limberg
+      given-names: Guilherme
+  year: 2026
+  doi: 10.48550/arXiv.2612.38859
+  url: "https://arxiv.org/abs/2612.38859"
+  conference:
+    name: "Highlights of Spanish Astrophysics XIII, XVII Scientific Meeting of the Spanish Astronomical Society"
+    city: "Tarragona"
+    country: "ES"
+    date-start: "2026-07-13"
+    date-end: "2026-07-17"
