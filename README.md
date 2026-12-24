@@ -11,7 +11,7 @@ The data location:
 
 **Paper:** A. Khalatyan, F. Anders, C. Chiappini, A. B. A. Queiroz, S. Nepal & G. Limberg (2026),
 *Updated StarHorse results for Gaia DR3 stars: Sharper maps of the inner Milky Way and beyond*,
-in *Highlights on Spanish Astrophysics XIII, Proceedings of the XVII Scientific Meeting of the Spanish Astronomical Society* (Tarragona, Spain); [arXiv:XXXXX](https://arxiv.org/abs/XXXXX) (placeholder).
+in *Highlights of Spanish Astrophysics XIII, Proceedings of the XVII Scientific Meeting of the Spanish Astronomical Society* (Tarragona, Spain); [arXiv:2612.38859](https://arxiv.org/abs/2612.38859).
 
 **Data release:** [doi:10.17876/data/2026_1](https://doi.org/10.17876/data/2026_1).
 
